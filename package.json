@@ -1,0 +1,20 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "Estudando nodejs",
+  "homepage": "https://github.com/Maycon088/NodeJs#readme",
+  "bugs": {
+    "url": "https://github.com/Maycon088/NodeJs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maycon088/NodeJs.git"
+  },
+  "license": "ISC",
+  "author": "Maycon Rocha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
